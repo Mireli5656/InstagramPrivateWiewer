@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Viewer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="viewer">
+    <h1 class="viewer__title">Profile Viewer</h1>
+    <p class="viewer__sub">Enter a username to look up a profile.</p>
+
+    <form class="viewer__form" id="lookupForm" autocomplete="off">
+      <div class="field">
+        <span class="field__prefix">@</span>
+        <input
+          class="field__input"
+          id="username"
+          type="text"
+          placeholder="username"
+          spellcheck="false"
+          required
+        />
+      </div>
+      <button class="btn" id="submitBtn" type="submit">Look up</button>
+    </form>
+
+    <section class="result" id="result" aria-live="polite">
+      <div class="result__empty" id="emptyState">No lookup yet.</div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
